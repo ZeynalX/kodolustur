@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ders Programı JSON Oluşturucu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Ders Programı JSON Oluşturucu</h1>
+        <p>Lütfen haftalık ders programınızı girin. Her gün için 8 ders alanı bulunmaktadır.</p>
+
+        <div class="schedule-grid">
+            <div class="day-container">
+                <h2>Pazartesi</h2>
+                <input type="text" id="pazartesi-1" placeholder="1. Ders">
+                <input type="text" id="pazartesi-2" placeholder="2. Ders">
+                <input type="text" id="pazartesi-3" placeholder="3. Ders">
+                <input type="text" id="pazartesi-4" placeholder="4. Ders">
+                <input type="text" id="pazartesi-5" placeholder="5. Ders">
+                <input type="text" id="pazartesi-6" placeholder="6. Ders">
+                <input type="text" id="pazartesi-7" placeholder="7. Ders">
+                <input type="text" id="pazartesi-8" placeholder="8. Ders">
+            </div>
+
+            <div class="day-container">
+                <h2>Salı</h2>
+                <input type="text" id="sali-1" placeholder="1. Ders">
+                <input type="text" id="sali-2" placeholder="2. Ders">
+                <input type="text" id="sali-3" placeholder="3. Ders">
+                <input type="text" id="sali-4" placeholder="4. Ders">
+                <input type="text" id="sali-5" placeholder="5. Ders">
+                <input type="text" id="sali-6" placeholder="6. Ders">
+                <input type="text" id="sali-7" placeholder="7. Ders">
+                <input type="text" id="sali-8" placeholder="8. Ders">
+            </div>
+
+            <div class="day-container">
+                <h2>Çarşamba</h2>
+                <input type="text" id="carsamba-1" placeholder="1. Ders">
+                <input type="text" id="carsamba-2" placeholder="2. Ders">
+                <input type="text" id="carsamba-3" placeholder="3. Ders">
+                <input type="text" id="carsamba-4" placeholder="4. Ders">
+                <input type="text" id="carsamba-5" placeholder="5. Ders">
+                <input type="text" id="carsamba-6" placeholder="6. Ders">
+                <input type="text" id="carsamba-7" placeholder="7. Ders">
+                <input type="text" id="carsamba-8" placeholder="8. Ders">
+            </div>
+
+            <div class="day-container">
+                <h2>Perşembe</h2>
+                <input type="text" id="persembe-1" placeholder="1. Ders">
+                <input type="text" id="persembe-2" placeholder="2. Ders">
+                <input type="text" id="persembe-3" placeholder="3. Ders">
+                <input type="text" id="persembe-4" placeholder="4. Ders">
+                <input type="text" id="persembe-5" placeholder="5. Ders">
+                <input type="text" id="persembe-6" placeholder="6. Ders">
+                <input type="text" id="persembe-7" placeholder="7. Ders">
+                <input type="text" id="persembe-8" placeholder="8. Ders">
+            </div>
+
+            <div class="day-container">
+                <h2>Cuma</h2>
+                <input type="text" id="cuma-1" placeholder="1. Ders">
+                <input type="text" id="cuma-2" placeholder="2. Ders">
+                <input type="text" id="cuma-3" placeholder="3. Ders">
+                <input type="text" id="cuma-4" placeholder="4. Ders">
+                <input type="text" id="cuma-5" placeholder="5. Ders">
+                <input type="text" id="cuma-6" placeholder="6. Ders">
+                <input type="text" id="cuma-7" placeholder="7. Ders">
+                <input type="text" id="cuma-8" placeholder="8. Ders">
+            </div>
+        </div>
+
+        <button id="generate-btn">JSON Oluştur ve İndir</button>
+
+        <div class="output-area">
+            <h3>Oluşturulan JSON Kodu:</h3>
+            <pre id="json-output"></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
